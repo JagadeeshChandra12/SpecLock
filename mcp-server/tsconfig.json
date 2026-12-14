@@ -5,11 +5,15 @@
     "moduleResolution": "node",
     "outDir": "./dist",
     "rootDir": "..",
+    "baseUrl": ".",
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
     "resolveJsonModule": true,
-    "forceConsistentCasingInFileNames": true
+    "forceConsistentCasingInFileNames": true,
+    "paths": {
+      "zod": ["./node_modules/zod"]
+    }
   },
   "include": [
     "src/**/*.ts",
