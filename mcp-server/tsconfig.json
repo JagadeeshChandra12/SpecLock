@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "outDir": "./dist",
+    "rootDir": "..",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": [
+    "src/**/*.ts",
+    "../lib/validation/**/*.ts",
+    "../lib/revisions/**/*.ts",
+    "../lib/workflow/**/*.ts",
+    "../lib/database/types.ts",
+    "../lib/database/order-service.ts"
+  ],
+  "exclude": ["node_modules", "dist"]
+}

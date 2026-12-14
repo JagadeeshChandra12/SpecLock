@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+mcp-server/node_modules/
+
+# Build outputs
+.next/
+out/
+dist/
+mcp-server/dist/
+coverage/
+
+# Environment variables
+.env*
+!.env.example
+mcp-server/.env*
+
+# Logs & OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+next-env.d.ts
+tsconfig.tsbuildinfo
